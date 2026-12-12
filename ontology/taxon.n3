@@ -1,0 +1,19 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus> a eco:NaturalEmbodiment ;
+    dct:title "Ptilonorhynchus violaceus (Satin Bowerbird)" ;
+    ocs:epistemicClass "Empirical" ;
+    eco:adultHeightM "0.242"^^xsd:decimal ;
+    eco:canopyWidthM "0.2"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#socket_observe> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#socket_ecological_couple> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+<https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus> dwc:scientificName "Ptilonorhynchus violaceus" ;
+    dwc:vernacularName "Satin Bowerbird" ;
+    dwc:order "Passeriformes" ;
+    dwc:family "Ptilonorhynchidae" .
