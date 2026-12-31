@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus"
 "@type": "HypermediaAssetManifest"
 name: "ptilonorhynchus-violaceus"
 slug: "ptilonorhynchus-violaceus"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:634a6a2f4e4a266dc58a7d67a859afc9814de70c69b10e93f6fadc08fce883c3"
   pre_upgrade_sha256: "634a6a2f4e4a266dc58a7d67a859afc9814de70c69b10e93f6fadc08fce883c3"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0894, -0.0001, -0.1861]
+  aabb_max_m: [0.0894, 0.2397, 0.1584]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

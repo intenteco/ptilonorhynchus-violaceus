@@ -8,7 +8,7 @@
     ],
     "bounds_min": [
       -0.08940000087022781,
-      -0.0000518749984621536,
+      -5.18749984621536e-05,
       -0.1860799938440323
     ],
     "camera_aspect": 1.0,
@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 45184,
-    "path": "\\\\?\\C:\\github\\eco-intent\\ptilonorhynchus-violaceus\\dist\\ptilonorhynchus-violaceus.10d",
+    "path": "\\/?/<workspace>/eco-intent/ptilonorhynchus-violaceus/dist/ptilonorhynchus-violaceus.10d",
     "sha256": "7ab23bf22bf0a700dfb46437899ea36a328d91da56df2c75cee90f1ae8354ebe"
   },
   "textures": {

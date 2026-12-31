@@ -32,47 +32,47 @@ let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
 let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
     mesh: frame_mesh, source_10d: unwrapped.container_10d, tangents: mikkt.tangents, bsdf_graph: bsdf.bsdf_json,
     colour_map: surface_pbr_set.colour, normal_map: surface_pbr_set.normal, orm_map: surface_pbr_set.orm,
-    albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus", topology: true, spatial_index: true
+    albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus", topology: true, spatial_index: true
 });
 let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
     source: pbr_base,
     joints: [
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#pelvis",swing_twist_rad:[0.25000,0.25000,-0.35000,0.35000],solver_regime:0,bone_length_m:0.08000,segment_mass_kg:0.09000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#spine_thorax",parent:0,swing_twist_rad:[0.30000,0.30000,-0.30000,0.30000],solver_regime:1,bone_length_m:0.07000,segment_mass_kg:0.05000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#neck_cervical",parent:1,swing_twist_rad:[0.55000,0.55000,-0.65000,0.65000],solver_regime:1,bone_length_m:0.05000,segment_mass_kg:0.02000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#cranium",parent:2,swing_twist_rad:[0.45000,0.45000,-0.55000,0.55000],solver_regime:1,bone_length_m:0.04000,segment_mass_kg:0.02000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#wing_l",parent:1,swing_twist_rad:[0.85000,0.65000,-0.80000,0.80000],solver_regime:1,bone_length_m:0.12000,segment_mass_kg:0.01500,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#wing_r",parent:1,swing_twist_rad:[0.85000,0.65000,-0.80000,0.80000],solver_regime:1,bone_length_m:0.12000,segment_mass_kg:0.01500,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#tarsus_l",parent:0,swing_twist_rad:[0.55000,0.25000,-0.35000,0.35000],solver_regime:1,bone_length_m:0.07000,segment_mass_kg:0.01000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#tarsus_r",parent:0,swing_twist_rad:[0.55000,0.25000,-0.35000,0.35000],solver_regime:1,bone_length_m:0.07000,segment_mass_kg:0.01000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#pes_l",parent:6,swing_twist_rad:[0.45000,0.20000,-0.25000,0.25000],solver_regime:1,bone_length_m:0.04000,segment_mass_kg:0.00500,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#pes_r",parent:7,swing_twist_rad:[0.45000,0.20000,-0.25000,0.25000],solver_regime:1,bone_length_m:0.04000,segment_mass_kg:0.00500,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#tail_fan",parent:0,swing_twist_rad:[0.35000,0.35000,-0.30000,0.30000],solver_regime:1,bone_length_m:0.11000,segment_mass_kg:0.01000,epistemic_tier:1,confidence_q8:242}
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#pelvis",swing_twist_rad:[0.25000,0.25000,-0.35000,0.35000],solver_regime:0,bone_length_m:0.08000,segment_mass_kg:0.09000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#spine_thorax",parent:0,swing_twist_rad:[0.30000,0.30000,-0.30000,0.30000],solver_regime:1,bone_length_m:0.07000,segment_mass_kg:0.05000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#neck_cervical",parent:1,swing_twist_rad:[0.55000,0.55000,-0.65000,0.65000],solver_regime:1,bone_length_m:0.05000,segment_mass_kg:0.02000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#cranium",parent:2,swing_twist_rad:[0.45000,0.45000,-0.55000,0.55000],solver_regime:1,bone_length_m:0.04000,segment_mass_kg:0.02000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#wing_l",parent:1,swing_twist_rad:[0.85000,0.65000,-0.80000,0.80000],solver_regime:1,bone_length_m:0.12000,segment_mass_kg:0.01500,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#wing_r",parent:1,swing_twist_rad:[0.85000,0.65000,-0.80000,0.80000],solver_regime:1,bone_length_m:0.12000,segment_mass_kg:0.01500,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#tarsus_l",parent:0,swing_twist_rad:[0.55000,0.25000,-0.35000,0.35000],solver_regime:1,bone_length_m:0.07000,segment_mass_kg:0.01000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#tarsus_r",parent:0,swing_twist_rad:[0.55000,0.25000,-0.35000,0.35000],solver_regime:1,bone_length_m:0.07000,segment_mass_kg:0.01000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#pes_l",parent:6,swing_twist_rad:[0.45000,0.20000,-0.25000,0.25000],solver_regime:1,bone_length_m:0.04000,segment_mass_kg:0.00500,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#pes_r",parent:7,swing_twist_rad:[0.45000,0.20000,-0.25000,0.25000],solver_regime:1,bone_length_m:0.04000,segment_mass_kg:0.00500,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#tail_fan",parent:0,swing_twist_rad:[0.35000,0.35000,-0.30000,0.30000],solver_regime:1,bone_length_m:0.11000,segment_mass_kg:0.01000,epistemic_tier:1,confidence_q8:242}
     ]
 });
 let rig_binds = [
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#pelvis",world_position_m:[0.0,0.000,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#spine_thorax",world_position_m:[0.0,0.021,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#neck_cervical",world_position_m:[0.0,0.041,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#cranium",world_position_m:[0.0,0.062,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#wing_l",world_position_m:[0.0,0.082,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#wing_r",world_position_m:[0.0,0.103,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#tarsus_l",world_position_m:[0.0,0.123,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#tarsus_r",world_position_m:[0.0,0.144,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#pes_l",world_position_m:[0.0,0.165,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#pes_r",world_position_m:[0.0,0.185,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#tail_fan",world_position_m:[0.0,0.206,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]}
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#pelvis",world_position_m:[0.0,0.000,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#spine_thorax",world_position_m:[0.0,0.021,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#neck_cervical",world_position_m:[0.0,0.041,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#cranium",world_position_m:[0.0,0.062,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#wing_l",world_position_m:[0.0,0.082,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#wing_r",world_position_m:[0.0,0.103,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#tarsus_l",world_position_m:[0.0,0.123,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#tarsus_r",world_position_m:[0.0,0.144,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#pes_l",world_position_m:[0.0,0.165,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#pes_r",world_position_m:[0.0,0.185,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#tail_fan",world_position_m:[0.0,0.206,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]}
 ];
 let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 1.20, actor_group_iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#pelvis", context_iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus"
+    falloff_m: 1.20, actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#pelvis", context_iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus"
 });
 let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 1.20, actor_group_iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#pelvis", context_iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus",
+    falloff_m: 1.20, actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#pelvis", context_iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus",
     morph_targets: [
-        { iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#morph_primary_flex", deltas: [{ vertex: 0, position_m: [0.0, 0.008, 0.0] }, { vertex: 1, position_m: [0.0, 0.005, 0.003] }] },
-        { iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#morph_secondary_settle", deltas: [{ vertex: 2, position_m: [0.0, -0.006, 0.0] }, { vertex: 3, position_m: [0.003, -0.004, 0.0] }] }
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#morph_primary_flex", deltas: [{ vertex: 0, position_m: [0.0, 0.008, 0.0] }, { vertex: 1, position_m: [0.0, 0.005, 0.003] }] },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#morph_secondary_settle", deltas: [{ vertex: 2, position_m: [0.0, -0.006, 0.0] }, { vertex: 3, position_m: [0.003, -0.004, 0.0] }] }
     ]
 });
 let pheno_a = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
@@ -85,7 +85,7 @@ let pheno_b = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
 });
 let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
     source: skl2.container_10d,
-    taxon_iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus",
+    taxon_iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus",
     envelope: {
         length_m: [0.061, 0.286],
         width_m: [0.156, 0.729],
@@ -100,8 +100,8 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
     ],
     mode_count: 2,
     affordances: [
-        {action_iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#act_inspect_plumage",anchor_joint_iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#pelvis",capability_iri:"https://ecopunk.org/ontology/biosphere#EcologicalAffordance",topic_iri:"https://ecopunk.org/topic/avian_observation",category:"physical"},
-        {action_iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#act_bower_curation",anchor_joint_iri:"https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#pelvis",capability_iri:"https://ecopunk.org/ontology/biosphere#EcologicalAffordance",topic_iri:"https://ecopunk.org/topic/blue_artefact_display",category:"physical"}
+        {action_iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#act_inspect_plumage",anchor_joint_iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#pelvis",capability_iri:"https://ns.civics.au/ecopunk/ontology/biosphere#EcologicalAffordance",topic_iri:"https://ns.civics.au/ecopunk/topic/avian_observation",category:"physical"},
+        {action_iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#act_bower_curation",anchor_joint_iri:"https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#pelvis",capability_iri:"https://ns.civics.au/ecopunk/ontology/biosphere#EcologicalAffordance",topic_iri:"https://ns.civics.au/ecopunk/topic/blue_artefact_display",category:"physical"}
     ],
     developmental_keyframes: [
         { age_days: 0.0, stage: 1, crown_scale: 0.98, trunk_scale: 0.98, lai_multiplier: 0.96 },
@@ -110,10 +110,10 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
 });
 let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
     source: base_skin.mesh,
-    geometry_iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#gtop",
+    geometry_iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#gtop",
     metric_regime: "Euclidean",
     graphs: [{
-        graph_iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#ecological_interaction_sockets",
+        graph_iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#ecological_interaction_sockets",
         role: "SemanticOverlay",
         morphology: "DirectedMultigraph",
         anchors: [
@@ -155,10 +155,10 @@ let motor_fti = capability.invoke("hypermedia.kinetics.interpolate_motor_fti", {
 });
 let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 960, max_error: 0.04 });
 let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 320, max_error: 0.09 });
-let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#lod1", topology: true, spatial_index: true });
-let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#lod2", topology: true, spatial_index: true });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#lod2", topology: true, spatial_index: true });
 let impostor_src = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
-    mesh: frame_mesh, bsdf_graph: bsdf.bsdf_json, entity_iri: "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus#impostor-src", topology: true, spatial_index: false
+    mesh: frame_mesh, bsdf_graph: bsdf.bsdf_json, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus#impostor-src", topology: true, spatial_index: false
 });
 let impostor = capability.invoke("hypermedia.manifold.build_cluster_dag_and_impostor", {
     source_10d: impostor_src, bake_octahedral_impostor: true, impostor_grid: 4, impostor_view_resolution: 16

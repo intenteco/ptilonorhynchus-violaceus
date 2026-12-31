@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus",
   "slug": "ptilonorhynchus-violaceus",
   "title": "Ptilonorhynchus violaceus (Satin Bowerbird)",
   "source_repo": "eco-intent",

@@ -1,6 +1,6 @@
 # Ptilonorhynchus violaceus (Satin Bowerbird) (`ptilonorhynchus-violaceus`)
 
-- **Entity IRI:** `https://ecopunk.org/entity/taxa/ptilonorhynchus-violaceus`
+- **Entity IRI:** `https://ns.civics.au/ecopunk/entity/taxa/ptilonorhynchus-violaceus`
 - **Domain:** `biosphere` (`fauna`)
 - **Epistemic Class:** `Empirical`
 - **Schema:** `hmc-asset-schema/v2` / Holographic `.10d` v2 (`HOLO 0x0306`)
