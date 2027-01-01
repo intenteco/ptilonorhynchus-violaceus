@@ -8,7 +8,7 @@
     ],
     "bounds_min": [
       -0.08940000087022781,
-      -5.18749984621536e-05,
+      -0.0000518749984621536,
       -0.1860799938440323
     ],
     "camera_aspect": 1.0,
@@ -19,7 +19,7 @@
       0.11980906128883362,
       -0.013824999332427979
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 27,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 2116,
     "vertex_count": 1082,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 45184,
-    "path": "\\/?/<workspace>/eco-intent/ptilonorhynchus-violaceus/dist/ptilonorhynchus-violaceus.10d",
-    "sha256": "7ab23bf22bf0a700dfb46437899ea36a328d91da56df2c75cee90f1ae8354ebe"
+    "bytes": 325632,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\ptilonorhynchus-violaceus\\subd\\export\\ptilonorhynchus-violaceus-pbr.10d",
+    "sha256": "90b488a563df71bd9fdb1f9476f0feda47268daf01eb0d2209935d1a0d414240"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 120838,
+      "bytes": 4765269,
       "camera_distance_applied": 0.6437456607818604,
       "camera_distance_requested": 0.6437456607818604,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "71149438a5cde3eeb9f9032afa751597160842aa2678ca2479ec4d0999736868",
+      "sha256": "e3a25d10de7dc9d868d88031ad3adee027554fd1946b06dfff3f2073c21f800b",
       "width": 2048
     },
     {
-      "bytes": 127255,
+      "bytes": 4756626,
       "camera_distance_applied": 0.6437456607818604,
       "camera_distance_requested": 0.6437456607818604,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "474dcb1b912f81a0b149ea2042a7e6a26ef8ad6e00d9570ee9052914ec359ef1",
+      "sha256": "e7bd986926919bafa6625f4869c514b802a10117bd32f2fca0cb23fe88660f39",
       "width": 2048
     },
     {
-      "bytes": 127977,
+      "bytes": 4753264,
       "camera_distance_applied": 0.6437456607818604,
       "camera_distance_requested": 0.6437456607818604,
       "camera_pitch": 0.11999999731779099,
@@ -113,7 +116,7 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "27db7cc722193ec91213fff588186727bd1b889d86683d024ed09fec4c16b173",
+      "sha256": "b4a50c8544c49285b5a02ffd8b9d1cf498a7eac9e0a8022a5ac2e2093d617cae",
       "width": 2048
     }
   ]
