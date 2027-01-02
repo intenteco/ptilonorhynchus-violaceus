@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1469184,
-    "path": "\\\\?\\C:\\github\\eco-intent\\ptilonorhynchus-violaceus\\dist\\ptilonorhynchus-violaceus-pbr.10d",
+    "path": "ptilonorhynchus-violaceus/dist/ptilonorhynchus-violaceus-pbr.10d",
     "sha256": "449627a46574ee8d8a29329cc68af2d1df8ee2d51f241dc337b1f1e65df42c16"
   },
   "textures": {
     "asset_key": "outputs/ptilonorhynchus-violaceus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\ptilonorhynchus-violaceus\\dist\\ptilonorhynchus-violaceus.hmc",
+    "hmc_path": "ptilonorhynchus-violaceus/dist/ptilonorhynchus-violaceus.hmc",
     "hmc_sha256": "523a8efa1426dee600acdb3cdbc43c15a642e5abb5f145bdd2cc3435c49de24d",
     "requested": 2,
     "resident": 2
